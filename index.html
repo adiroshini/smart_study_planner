@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Planner</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📘 Smart Study Planner</h1>
+        </div>
+
+        <div class="greeting">
+            <h2>Hi there! 👋</h2>
+            <p id="greeting-text">You have <span id="task-count">0</span> tasks. Let's make today productive!</p>
+        </div>
+
+        <div class="progress-section">
+            <h3>📈 Your Progress</h3>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <div class="progress-text" id="progress-text">0% Complete (0 of 0 tasks)</div>
+            </div>
+        </div>
+
+        <div class="add-task-form">
+            <h3>✨ Add New Task</h3>
+            <div class="form-group">
+                <input type="text" id="task-title" placeholder="What do you need to study? 📚">
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <select id="task-priority">
+                        <option value="medium">📊 Medium Priority</option>
+                        <option value="high">🔥 High Priority</option>
+                        <option value="low">🌱 Low Priority</option>
+                    </select>
+                </div>
+            </div>
+            <button class="add-btn" onclick="addTask()">Add Task 🚀</button>
+        </div>
+
+        <div class="tasks-section">
+            <h3>📝 Your Tasks</h3>
+            <div id="tasks-container">
+                <div class="empty-state">
+                    <span class="emoji">🎯</span>
+                    <p>No tasks yet! Add your first study goal above.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="notification" class="notification">
+        <span id="notification-text"></span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
