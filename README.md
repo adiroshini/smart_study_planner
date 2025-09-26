@@ -56,3 +56,5 @@
 5. GitHub Pages / Netlify Documentation – Deployment
 
 ---
+# GitHub live link
+https://adiroshini.github.io/smart_study_planner/
